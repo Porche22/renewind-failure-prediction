@@ -1,0 +1,7 @@
+google-generativeai
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn
+tensorflow
